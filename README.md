@@ -7,7 +7,7 @@
 **Apunta qué hay en cada caja y encuéntralo sin abrirlas.**
 
 Inventario para el trastero, el garaje, el altillo y las mudanzas.
-Funciona sin internet · Sin cuentas · Sin anuncios · 2 MB
+Funciona sin conexión · Sin cuentas · Sin anuncios · 3 MB
 
 [Política de privacidad](legal/privacidad.md) ·
 [Condiciones de uso](legal/terminos.md) ·
@@ -61,15 +61,14 @@ manos ocupadas.
 - **Historial de los últimos cambios**, para volver atrás si borras algo sin querer.
 - **Tema claro y oscuro.**
 
-## Privacidad: no es una promesa, es una comprobación
+## Privacidad
 
-**La aplicación no declara el permiso de internet.** Sin ese permiso Android no le
-deja abrir ninguna conexión, así que no puede enviar nada a ningún sitio ni aunque el
-código lo intentara. Puedes verlo tú mismo en la ficha de Google Play, en el apartado
-de permisos.
+**Tu inventario no sale del teléfono.** No hay cuentas, ni anuncios, ni analítica, ni
+servidores propios. La aplicación declara el permiso de internet porque lo exige la
+facturación de Google Play, y solo lo usa para preguntarle a Google si has hecho la compra.
 
-Sin cuentas, sin anuncios, sin analítica y sin servidores. El único permiso que pide
-es la **cámara**, y solo mientras tienes abierto el escáner de códigos.
+Pide la **cámara** para leer los QR de tus etiquetas y, si quieres, para hacer fotos de tus
+cosas. Las imágenes del escáner se analizan al momento y no se guardan.
 
 → [Política de privacidad completa](legal/privacidad.md)
 
@@ -105,10 +104,11 @@ Aquí viven la web y los documentos legales. **El código fuente es privado.**
 ## Contacto
 
 Dudas, fallos y sugerencias, en las [incidencias de este
-repositorio](https://github.com/yonaesp/cajas-etiquetadas/issues).
+repositorio](https://github.com/yonaesp/cajas-etiquetadas/issues), o
+escribiendo a <cajasetiquetadas@domochollos.com>.
 
 ---
 
 <div align="center">
-<sub>Hecho en España · Sin anuncios, sin compras y sin recoger datos</sub>
+<sub>Hecho en España · Sin anuncios y sin recoger datos · Gratis, con una compra opcional</sub>
 </div>

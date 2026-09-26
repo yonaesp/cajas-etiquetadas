@@ -1,6 +1,6 @@
 # Condiciones de uso de Cajas Etiquetadas
 
-**Versión 1.0 · 30 de julio de 2026**
+**Versión 1.1 · 30 de julio de 2026**
 
 ## Qué es esto
 
@@ -14,10 +14,18 @@ las aceptas.
 
 ## Lo que cuesta y lo que incluye
 
-La aplicación es **gratuita**. No tiene publicidad, ni compras dentro, ni
-suscripciones, ni versiones de pago, ni funciones bloqueadas a la espera de que pagues.
+La aplicación es **gratuita** y no tiene publicidad, ni suscripciones, ni cuentas, ni
+registro: se instala y se usa.
 
-Tampoco hay cuentas ni registro: se instala y se usa.
+Dentro hay **un pago único** que desbloquea algunas funciones —las fotos de tus cosas, la
+capacidad de las cajas, deslizar una fila, las marcas de manipulación, los tags, combinar
+dos cajas, generar códigos con tus palabras y la copia `.zip` con las fotos dentro—. Se
+paga una vez y se queda; no es una suscripción y no caduca. Lo que ya es gratis seguirá
+siéndolo: el inventario sin límite, buscar y guardar escribiendo, el mapa, las etiquetas
+para imprimir, el historial y las copias en Excel y `.json`.
+
+El cobro lo gestiona Google Play de principio a fin. La aplicación no ve ni guarda ningún
+dato de pago.
 
 ## Uso permitido
 
@@ -30,8 +38,10 @@ sin respetar las licencias que se indican más abajo. Tampoco usarla para nada i
 
 ## Tus datos son tuyos
 
-Lo que apuntas es tuyo. La aplicación no lo envía a ningún sitio: no declara el
-permiso de internet, así que técnicamente no puede. El detalle está en la
+Lo que apuntas es tuyo y **no se envía a ningún sitio**: no hay servidor propio, ni
+analítica, ni publicidad, ni cuentas. La aplicación sí declara el permiso de internet,
+y lo usa **solo** la facturación de Google Play para comprobar si la compra existe; esa
+consulta no lleva nada tuyo. El detalle está en la
 [política de privacidad](privacidad.md).
 
 **Conservarlo es responsabilidad tuya.** Si pierdes el teléfono, lo restableces de
@@ -80,5 +90,7 @@ número de versión de arriba subirá. Mientras siga poniendo 1.0, no ha cambiad
 
 Se aplica la legislación española.
 
-Para dudas, fallos o sugerencias:
+Para dudas, fallos o sugerencias: <cajasetiquetadas@domochollos.com>
+
+Para informar de un fallo con detalle, también
 <https://github.com/yonaesp/cajas-etiquetadas/issues>

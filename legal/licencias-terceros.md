@@ -58,7 +58,9 @@ Se hace constar expresamente porque afecta a tu privacidad:
 - **Sin bibliotecas de analítica** de ningún tipo.
 - **Sin bibliotecas de publicidad.**
 - **Sin SDK de redes sociales** ni de inicio de sesión.
-- **Sin servicios en la nube.** La aplicación no declara el permiso `INTERNET`.
+- **Sin servicios en la nube.** No hay servidor propio, ni analítica, ni
+  publicidad. El permiso `INTERNET` lo declara solo la facturación de Google
+  Play, y lo usa únicamente para comprobar si la compra existe.
 
 ---
 
