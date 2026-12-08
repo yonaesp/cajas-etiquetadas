@@ -1,6 +1,8 @@
-# Política de privacidad de Cajas Etiquetadas
+# Política de privacidad de Cajas Etiquetadas (Labeled Boxes)
 
 **Versión 1.5 · 11 de agosto de 2026**
+
+[Read this policy in English](privacy.md)
 
 > Generado desde el texto que lee la propia aplicación
 > (`app/src/main/java/com/cajasorden/datos/Privacidad.kt`) con
