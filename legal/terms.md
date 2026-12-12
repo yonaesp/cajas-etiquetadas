@@ -85,7 +85,7 @@ to Excel or to a backup, so it never gets trapped inside.
 ## Third-party components
 
 The app includes third-party libraries. They are listed, with their copyright holders
-and licenses, in [third-party licenses](licencias-terceros.md) (in Spanish).
+and licenses, in [third-party licenses](third-party-licenses.md).
 
 ## Changes to these terms
 
